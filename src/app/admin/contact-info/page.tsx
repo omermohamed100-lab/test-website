@@ -69,7 +69,7 @@ export default function ContactInfoSettingsPage() {
       </div>
 
       <div className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
-        <form onSubmit={handleSubmit} className="p-8">
+        <form onSubmit={handleSubmit} className="p-4 sm:p-8">
           <h2 className="text-lg font-medium text-gray-900 mb-6">Contact Information</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">

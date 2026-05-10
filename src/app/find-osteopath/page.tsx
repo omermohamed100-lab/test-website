@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
+import PageHeader from '@/components/layout/PageHeader';
 
 type Osteopath = {
   id: string;
@@ -60,17 +61,15 @@ export default function FindOsteopathPage() {
   };
 
   return (
-    <div className="flex-grow bg-slate-50 py-10 sm:py-16">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+    <div className="flex-grow">
+      <PageHeader
+        eyebrow="Directory"
+        title="Find an Osteopath"
+        subtitle="Search our directory of certified practitioners across Egypt and the Middle East — all meeting EGSOM's rigorous standards."
+      />
 
-        {/* Header */}
-        <div className="mb-8 sm:mb-10">
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-brand-900 mb-3">Find an Osteopath</h1>
-          <p className="text-gray-600 max-w-2xl text-sm sm:text-base">
-            Search our directory of certified osteopathic practitioners across Egypt and the Middle East.
-            All members listed here have met EGSOM&apos;s rigorous standards for education and clinical practice.
-          </p>
-        </div>
+      <div className="bg-slate-50 py-12 sm:py-16">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
 
         {/* Search bar */}
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-4 sm:p-6 mb-6 sm:mb-8">
@@ -215,6 +214,7 @@ export default function FindOsteopathPage() {
             ))}
           </div>
         )}
+      </div>
       </div>
     </div>
   );

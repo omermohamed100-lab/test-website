@@ -83,9 +83,9 @@ export default function AdminOsteopathsPage() {
 
   return (
     <div className="max-w-6xl mx-auto">
-      <div className="flex justify-between items-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-900">Manage Osteopaths</h1>
-        <button onClick={openCreate} className="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg font-medium transition-colors">
+      <div className="flex flex-wrap justify-between items-center gap-3 mb-6 sm:mb-8">
+        <h1 className="text-2xl sm:text-3xl font-bold text-gray-900">Manage Osteopaths</h1>
+        <button onClick={openCreate} className="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg font-medium transition-colors text-sm sm:text-base">
           Add Osteopath
         </button>
       </div>
@@ -150,7 +150,7 @@ export default function AdminOsteopathsPage() {
               </button>
             </div>
             <form onSubmit={handleSubmit} className="p-6 space-y-4">
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className={labelCls}>Full Name *</label>
                   <input required type="text" value={formData.name} onChange={e => set({ name: e.target.value })} className={inputCls} />
@@ -160,7 +160,7 @@ export default function AdminOsteopathsPage() {
                   <input required type="text" value={formData.specialty} onChange={e => set({ specialty: e.target.value })} className={inputCls} placeholder="e.g. Structural Osteopathy" />
                 </div>
               </div>
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className={labelCls}>City *</label>
                   <input required type="text" value={formData.city} onChange={e => set({ city: e.target.value })} className={inputCls} />
@@ -174,7 +174,7 @@ export default function AdminOsteopathsPage() {
                 <label className={labelCls}>Location / Address</label>
                 <input type="text" value={formData.location} onChange={e => set({ location: e.target.value })} className={inputCls} placeholder="e.g. Maadi, Cairo" />
               </div>
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className={labelCls}>Phone</label>
                   <input type="text" value={formData.phone} onChange={e => set({ phone: e.target.value })} className={inputCls} />

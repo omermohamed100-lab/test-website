@@ -39,7 +39,7 @@ export default function LoginPage() {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-slate-50 py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-md w-full space-y-8 glass-panel p-10 rounded-2xl">
+      <div className="max-w-md w-full space-y-8 glass-panel p-6 sm:p-10 rounded-2xl">
         <div>
           <div className="flex justify-center">
             <img src="/logo.png" alt="EGSOM Logo" className="w-20 h-20 object-contain bg-white rounded-full p-2 shadow-sm" />
